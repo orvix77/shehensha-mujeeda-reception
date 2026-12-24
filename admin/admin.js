@@ -1,6 +1,6 @@
 const SUPABASE_URL = "https://tjcyzkowkenoodiglvee.supabase.co";
 const SUPABASE_KEY = "sb_publishable_pLX_YRwVtJqDefhL1dLMnA_23KQOdD0";
-const ADMIN_EMAIL = "REPLACE_WITH_YOUR_NEW_SUPABASE_ADMIN_EMAIL".toLowerCase();
+const ADMIN_EMAIL = "mujeedapattani10@gmail.com".toLowerCase();
 
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
@@ -86,7 +86,10 @@ async function deleteWish(id) {
 
   if (!confirmed) return;
 
-  const { error } = await db.from("shehensha_guest_wishes").delete().eq("id", id);
+  const { error } = await db
+    .from("shehensha_guest_wishes")
+    .delete()
+    .eq("id", id);
 
   if (error) {
     console.error("Delete wish error:", error);
@@ -405,7 +408,10 @@ async function deleteGuest(id) {
 
   if (!confirmed) return;
 
-  const { error } = await db.from("shehensha_guest_rsvps").delete().eq("id", id);
+  const { error } = await db
+    .from("shehensha_guest_rsvps")
+    .delete()
+    .eq("id", id);
 
   if (error) {
     alert("Unable to delete guest: " + error.message);
