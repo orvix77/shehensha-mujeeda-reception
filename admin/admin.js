@@ -1,6 +1,6 @@
 const SUPABASE_URL = "https://tjcyzkowkenoodiglvee.supabase.co";
 const SUPABASE_KEY = "sb_publishable_pLX_YRwVtJqDefhL1dLMnA_23KQOdD0";
-const ADMIN_EMAIL = "mujeedapattani10@gmail.com".toLowerCase();
+const ADMIN_EMAIL = "mujeedapattan10@gmail.com".toLowerCase();
 
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
