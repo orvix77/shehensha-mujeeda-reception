@@ -6,9 +6,9 @@ const CONFIG = {
   brideName: "Mujeeda Shahana ",
   groomName: "Shehensha P",
 
-  // Date selected to prioritize 8 Sha'ban 1448 AH: 16 January 2027.
+  // Date selected to prioritize 8 Sha'ban 1448 AH: 17 January 2027.
   // Local moon-sighting calendars can vary by one day.
-  date: "2027-01-16",
+  date: "2027-01-17",
   time: "10:00",
   timeLabel: "10:00 AM",
   islamicDate: "8 Sha'ban 1448 AH",
@@ -29,7 +29,7 @@ const CONFIG = {
 
   rsvpPhone: "",
   rsvpMessage:
-    "Assalamu Alaikum! I would like to confirm my presence at the wedding reception of Shehensha P & Mujeeda Shahana  on 16 January 2027 at 10:00 AM.",
+    "Assalamu Alaikum! I would like to confirm my presence at the wedding reception of Shehensha P & Mujeeda Shahana  on 17 January 2027 at 10:00 AM.",
 
   calendarDurationHours: 2,
 };
